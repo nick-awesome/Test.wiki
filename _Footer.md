@@ -1,1 +1,1 @@
-![](http://hdw.eweb4.com/wallpapers/11884/)
+![footer](http://kodakphotoscanner.com/img/footer-full.jpg)
