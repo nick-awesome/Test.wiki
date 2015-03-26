@@ -1,1 +1,1 @@
-Welcome to the Test wiki!
+[Contribution requirements](https://github.com/mmalyshenko/Test/wiki/Contribution-requirements-and-guidelines)
